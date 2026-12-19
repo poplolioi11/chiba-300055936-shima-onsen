@@ -2,7 +2,8 @@
   "frames": 1,
   "tiers": 4,
   "transcription_units": 109,
-  "marked_groups": 23,
-  "gap_signs": 4,
-  "annotations": 36
+  "marked_groups": 60,
+  "gap_signs": 2,
+  "annotations": 64,
+  "decisions": 172
 }
