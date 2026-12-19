@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《四万温泉入浴中心得》（1881，千葉大學附屬圖書館亥鼻分館 62849～46） / Shima onsen nyūyokuchū kokoroe — A guide to bathing and lodging at Shima Hot Springs, Japan</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>Zenodo</publisher><idno type="DOI">10.5281/zenodo.25417601</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「四万温泉入浴中心得」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055936">62849～46</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗表示暫讀，□ 表示殘缺或未辨，〔 〕為小字，｜分隔雙行。保留原件的歷史用語，未加現代標點。 Each div represents a band. See glosses.json for separate readings.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><pb n="1" facs="https://kokusho.nijl.ac.jp/biblio/300055936/canvas/0"/><div n="1">
+<ab xml:id="T1-01" type="column" n="1">四萬温泉入浴中心得</ab>
+<ab xml:id="T1-02" type="column" n="2">鑛泉の名</ab>
+<ab xml:id="T1-03" type="column" n="3">字新　<unclear>監</unclear>の湯　岩根の湯　瀧の湯</ab>
+<ab xml:id="T1-04" type="column" n="4">湯の内　上の湯　明治の湯　河原の湯</ab>
+<ab xml:id="T1-05" type="column" n="5">字山　上の湯　中の湯　下の湯</ab>
+<ab xml:id="T1-06" type="column" n="6">口の内　玉の湯　瀧の湯　内湯</ab>
+<ab xml:id="T1-07" type="column" n="7">鑛泉の質</ab>
+<ab xml:id="T1-08" type="column" n="8">一鑛泉一千立方センチメートル即ち</ab>
+<ab xml:id="T1-09" type="column" n="9">一リートル中左の成分を含む</ab>
+<ab xml:id="T1-10" type="column" n="10">食鹽　<hi rend="small">一、四五｜四〇</hi></ab>
+<ab xml:id="T1-11" type="column" n="11"><hi rend="small">クロール｜<unclear>カ</unclear>トリユム</hi>　<hi rend="small">〇、二六｜二〇</hi></ab>
+<ab xml:id="T1-12" type="column" n="12">硫酸加里　〇、二九四五</ab>
+<ab xml:id="T1-13" type="column" n="13">硫酸曹達</ab>
+<ab xml:id="T1-14" type="column" n="14">硫酸加<unclear>兒</unclear>基　<hi rend="small">〇、二八｜三七</hi></ab>
+<ab xml:id="T1-15" type="column" n="15">硫酸苦土　跟跡</ab>
+<ab xml:id="T1-16" type="column" n="16">珪酸　同</ab>
+<ab xml:id="T1-17" type="column" n="17">燐酸　<hi rend="small">〇、〇六｜一九</hi></ab>
+<ab xml:id="T1-18" type="column" n="18"><hi rend="small">第一クロール｜マンカン</hi>　跟跡</ab>
+<ab xml:id="T1-19" type="column" n="19">ブローム　同</ab>
+<ab xml:id="T1-20" type="column" n="20">有機質　同</ab>
+<ab xml:id="T1-21" type="column" n="21">入浴法注意</ab>
+<ab xml:id="T1-22" type="column" n="22">一浴泉の温度ハ大概華氏寒暖計の九十</ab>
+<ab xml:id="T1-23" type="column" n="23">八度乃至百度を適宜とす若し其熱</ab>
+<ab xml:id="T1-24" type="column" n="24">度之より過るハ害ひあり</ab>
+</div>
+<div n="2">
+<ab xml:id="T2-01" type="column" n="1">一浴數ハ老人一日一度少壮の者ハ一日三度</ab>
+<ab xml:id="T2-02" type="column" n="2">を適度のものとすへし入<gap reason="illegible"/>時こく</ab>
+<ab xml:id="T2-03" type="column" n="3">ハ朝夕をよろしとす</ab>
+<ab xml:id="T2-04" type="column" n="4">但し漫りに此度を過スときハ</ab>
+<ab xml:id="T2-05" type="column" n="5">多く害を招くへし</ab>
+<ab xml:id="T2-06" type="column" n="6">一蒸浴にハ直ち浴せざれバ一日二日</ab>
+<ab xml:id="T2-07" type="column" n="7">ハ常の槽に浴して土地の氣に<unclear>慣</unclear></ab>
+<ab xml:id="T2-08" type="column" n="8">泉の性に慣ひ一日に二三回を限る</ab>
+<ab xml:id="T2-09" type="column" n="9">へし蒸室へ入るにハ壱人にてハ</ab>
+<ab xml:id="T2-10" type="column" n="10">入るへからす夜間ハ別して注意</ab>
+<ab xml:id="T2-11" type="column" n="11">せん事なり</ab>
+<ab xml:id="T2-12" type="column" n="12">一病客ハ殊更に飲食を節し冷水冷</ab>
+<ab xml:id="T2-13" type="column" n="13">物生菜異食皆よろしからバ居所を</ab>
+<ab xml:id="T2-14" type="column" n="14">遠け夜間ハ衣裳を脱さゞるやう注意</ab>
+<ab xml:id="T2-15" type="column" n="15">し早く臥し早く起くべし毎日拾丁</ab>
+<ab xml:id="T2-16" type="column" n="16">より内外の道<unclear>或</unclear>逍遥して</ab>
+<ab xml:id="T2-17" type="column" n="17">適宜の運動をなすべし終日一室に</ab>
+<ab xml:id="T2-18" type="column" n="18"><unclear>退屈</unclear>して睡意に耽眠せるハ甚</ab>
+<ab xml:id="T2-19" type="column" n="19">よろしからず</ab>
+<ab xml:id="T2-20" type="column" n="20">一<unclear>汎</unclear>食後直ち入浴すべからず</ab>
+<ab xml:id="T2-21" type="column" n="21">一湯室にて髪を洗ひ或ひハ下帶</ab>
+<ab xml:id="T2-22" type="column" n="22">等洗ひて濁すへからす</ab>
+<ab xml:id="T2-23" type="column" n="23">一湯室におひて高聲にて話し雜又小</ab>
+<ab xml:id="T2-24" type="column" n="24">唄等に騷ぐのこと無用たるべし</ab>
+<ab xml:id="T2-25" type="column" n="25">但客舍にありても隣房<unclear>迷惑</unclear>致間ひ</ab>
+<ab xml:id="T2-26" type="column" n="26">養生の法に違ひぬ樣注意すべし</ab>
+</div>
+<div n="3">
+<ab xml:id="T3-01" type="column" n="1">入浴して應する病症</ab>
+<ab xml:id="T3-02" type="column" n="2">一慢性皮膚病<unclear>淋痛</unclear><hi rend="small">の類</hi>　頑固僂麻質私</ab>
+<ab xml:id="T3-03" type="column" n="3">脱<unclear>舊</unclear>性<unclear>疾</unclear>に由りて生する知覺</ab>
+<ab xml:id="T3-04" type="column" n="4">關節痿痺　神經痛</ab>
+<ab xml:id="T3-05" type="column" n="5"><unclear>搾</unclear>泉内服の心得</ab>
+<ab xml:id="T3-06" type="column" n="6">一<unclear>本</unclear>泉を服する者ハ<unclear>このかぎりに</unclear>服量を</ab>
+<ab xml:id="T3-07" type="column" n="7">能慎しみ濫りに服すべからず左</ab>
+<ab xml:id="T3-08" type="column" n="8">の病症に用ゆべし</ab>
+<ab xml:id="T3-09" type="column" n="9">衂血　胸のいたみ　消食不良</ab>
+<ab xml:id="T3-10" type="column" n="10">血の不足　肝臟病　便秘の癖ある者</ab>
+<ab xml:id="T3-11" type="column" n="11">神室痛</ab>
+<ab xml:id="T3-12" type="column" n="12">右の者ハ一度に目方拾六匁より四拾八</ab>
+<ab xml:id="T3-13" type="column" n="13">匁まで朝夕空心に服すべし内服</ab>
+<ab xml:id="T3-14" type="column" n="14">後ハ三十分時間を經ざれハ食餌致す</ab>
+<ab xml:id="T3-15" type="column" n="15">べからす</ab>
+<ab xml:id="T3-16" type="column" n="16">注意</ab>
+<ab xml:id="T3-17" type="column" n="17">一<unclear>金銀</unclear>其他大切の品ハ直に宿へ預け<gap reason="illegible"/></ab>
+<ab xml:id="T3-18" type="column" n="18">一宿にて出す日用品ハ米味噌薪炭</ab>
+<ab xml:id="T3-19" type="column" n="19">及油漬物等なり其外の物品ハ外店</ab>
+<ab xml:id="T3-20" type="column" n="20">より隨意に求むへし</ab>
+<ab xml:id="T3-21" type="column" n="21">一飲食の調理ハ<unclear>自分</unclear>にするも下婢を</ab>
+<ab xml:id="T3-22" type="column" n="22">雇て辨せしむるも隨意たる事</ab>
+<ab xml:id="T3-23" type="column" n="23">一番頭あるひハ下婢におひて行届か</ab>
+<ab xml:id="T3-24" type="column" n="24">ざることハ直に主人へ報すべき事</ab>
+<ab xml:id="T3-25" type="column" n="25">一飲食其他販賣主へハ温泉世話方に</ab>
+<ab xml:id="T3-26" type="column" n="26">て<unclear>定价</unclear><gap reason="illegible"/>記載の價格を以</ab>
+</div>
+<div n="4">
+<ab xml:id="T4-01" type="column" n="1">し置き無札の物ハ室内へ入れざること</ab>
+<ab xml:id="T4-02" type="column" n="2">御客注意あるべし若し右の者</ab>
+<ab xml:id="T4-03" type="column" n="3">濫賣其他不都合あら<unclear>を</unclear>速ス</ab>
+<ab xml:id="T4-04" type="column" n="4">宿へ御知下さるべし</ab>
+<ab xml:id="T4-05" type="column" n="5">貸室料</ab>
+<ab xml:id="T4-06" type="column" n="6">一日壹人に付</ab>
+<ab xml:id="T4-07" type="column" n="7">一等　金八錢</ab>
+<ab xml:id="T4-08" type="column" n="8">二等　金六錢</ab>
+<ab xml:id="T4-09" type="column" n="9">三等　金五錢</ab>
+<ab xml:id="T4-10" type="column" n="10">四等　金三錢五リン</ab>
+<ab xml:id="T4-11" type="column" n="11">但一室中多人數來れハ人員により定額を減少ス</ab>
+<ab xml:id="T4-12" type="column" n="12">夜着壱枚一夜　蒲團同上</ab>
+<ab xml:id="T4-13" type="column" n="13">一等　金六錢　金弐錢五リン</ab>
+<ab xml:id="T4-14" type="column" n="14">二等　金四錢五リン　金弐錢</ab>
+<ab xml:id="T4-15" type="column" n="15">三等　金三錢五リン　金壱錢八リン</ab>
+<ab xml:id="T4-16" type="column" n="16">四等　金弐錢五リン　金壱錢六リン</ab>
+<ab xml:id="T4-17" type="column" n="17">旅籠料　中飯</ab>
+<ab xml:id="T4-18" type="column" n="18">上等　金四十錢　金拾八錢</ab>
+<ab xml:id="T4-19" type="column" n="19">中等　金三十錢　金拾四錢</ab>
+<ab xml:id="T4-20" type="column" n="20">下等　金二十五錢　金拾二錢</ab>
+<ab xml:id="T4-21" type="column" n="21">下婢飯<unclear>焚</unclear>料</ab>
+<ab xml:id="T4-22" type="column" n="22">壱週間壱　金拾二錢五リン</ab>
+<ab xml:id="T4-23" type="column" n="23">人ヨリ<gap reason="illegible"/>人マテ　但四人以上ハ思召ヲ受ル</ab>
+<ab xml:id="T4-24" type="column" n="24">當所ヨリ各地江賃錢</ab>
+<ab xml:id="T4-25" type="column" n="25">輕尻壱疋　駕籠壱挺</ab>
+<ab xml:id="T4-26" type="column" n="26">中條マテ　金五十五錢　金壱円弐十錢</ab>
+<ab xml:id="T4-27" type="column" n="27">原町マテ　金七十錢　金壱円五十錢</ab>
+<ab xml:id="T4-28" type="column" n="28">上沢渡マテ　同　同</ab>
+<ab xml:id="T4-29" type="column" n="29">入ス川マテ　金八十錢　金壱円六十錢</ab>
+<ab xml:id="T4-30" type="column" n="30">大ツカマテ　同　同</ab>
+<ab xml:id="T4-31" type="column" n="31"><hi rend="small">ヤグラ壱ツ｜金十錢マシ</hi>　<hi rend="small">タキイ二錢以下｜金二十錢マシ</hi></ab>
+<ab xml:id="T4-32" type="column" n="32">上野國吾妻郡四万鑛泉元</ab>
+<ab xml:id="T4-33" type="column" n="33">明治十四年　田村茂三郎板</ab>
+</div></body></text></TEI>

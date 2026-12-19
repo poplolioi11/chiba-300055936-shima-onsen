@@ -1,0 +1,46 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《四万温泉入浴中心得》（1881，千葉大學附屬圖書館亥鼻分館 62849～46） / Shima onsen nyūyokuchū kokoroe — A guide to bathing and lodging at Shima Hot Springs, Japan",
+  "doi": "10.5281/zenodo.25417601",
+  "version": "0.1.0",
+  "date-released": "2026-12-19",
+  "keywords": [
+    "醫學史",
+    "History of Medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "溫泉療養",
+    "Balneotherapy",
+    "溫泉",
+    "Hot springs",
+    "健康教育",
+    "Health education",
+    "患者指南",
+    "Patient guides",
+    "明治時代",
+    "Meiji Japan",
+    "醫療旅遊",
+    "Medical tourism",
+    "旅宿費用",
+    "Lodging costs",
+    "物價史",
+    "Price history",
+    "四萬溫泉",
+    "Shima Onsen",
+    "數位人文",
+    "Digital humanities",
+    "振假名",
+    "Furigana"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055936-shima-onsen",
+  "license": "CC-BY-4.0"
+}
